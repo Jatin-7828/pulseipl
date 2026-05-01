@@ -1,0 +1,23 @@
+# ── Pulse-IPL  ·  Backend Dependencies ──────────────────────────
+# Core
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+
+# Google Gemini SDK
+google-genai==1.14.0
+
+# Redis (optional — app falls back to in-memory if unavailable)
+redis[hiredis]==5.3.0
+
+# Data & Validation
+pydantic==2.11.2
+pydantic-settings==2.9.1
+
+# HTTP client for Cricket API polling
+httpx==0.28.1
+
+# Background task scheduling
+apscheduler==3.11.0
+
+# Environment
+python-dotenv==1.1.0
